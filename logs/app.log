@@ -1,0 +1,136 @@
+2025-10-20 09:41:09 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 09:41:09 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 09:41:09 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 09:41:09 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 09:41:09 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 09:41:09 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 09:41:09 - main - INFO - 正在初始化資料庫...
+2025-10-20 09:41:09 - main - INFO - 資料庫結構初始化完成
+2025-10-20 09:41:09 - db.init_data - INFO - 開始初始化資料庫資料...
+2025-10-20 09:41:09 - db.init_data - INFO - 資料庫已有 10 筆文章，跳過初始化
+2025-10-20 09:41:09 - db.init_data - INFO - 資料庫資料初始化完成
+2025-10-20 09:41:17 - main - INFO - 應用程式正在關閉...
+2025-10-20 09:43:24 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 09:43:24 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 09:43:24 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 09:43:24 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 09:43:24 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 09:43:24 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 09:43:24 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 09:43:24 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 09:43:24 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 09:43:24 - main - INFO - 正在初始化資料庫...
+2025-10-20 09:43:24 - main - INFO - 資料庫結構初始化完成
+2025-10-20 09:43:24 - db.init_data - INFO - 開始初始化資料庫資料...
+2025-10-20 09:43:24 - db.init_data - INFO - 資料庫已有 10 筆文章，跳過初始化
+2025-10-20 09:43:24 - db.init_data - INFO - 資料庫資料初始化完成
+2025-10-20 09:44:42 - main - INFO - 應用程式正在關閉...
+2025-10-20 09:44:43 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 09:44:43 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 09:44:43 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 09:44:43 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 09:44:43 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 09:44:43 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 09:44:43 - main - INFO - 正在初始化資料庫...
+2025-10-20 09:44:43 - main - INFO - 資料庫結構初始化完成
+2025-10-20 09:44:43 - db.init_data - INFO - 開始初始化資料庫資料...
+2025-10-20 09:44:43 - db.init_data - INFO - 資料庫已有 10 筆文章，跳過初始化
+2025-10-20 09:44:43 - db.init_data - INFO - 資料庫資料初始化完成
+2025-10-20 09:45:37 - main - INFO - 應用程式正在關閉...
+2025-10-20 09:45:37 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 09:45:37 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 09:45:37 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 09:45:37 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 09:45:37 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 09:45:37 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 09:45:37 - main - INFO - 正在初始化資料庫...
+2025-10-20 09:45:37 - main - INFO - 資料庫結構初始化完成
+2025-10-20 09:45:37 - db.init_data - INFO - 開始初始化資料庫資料...
+2025-10-20 09:45:37 - db.init_data - INFO - 資料庫已有 10 筆文章，跳過初始化
+2025-10-20 09:45:37 - db.init_data - INFO - 資料庫資料初始化完成
+2025-10-20 09:45:50 - routers.posts - INFO - 列出所有文章
+2025-10-20 09:59:26 - main - INFO - 應用程式正在關閉...
+2025-10-20 10:02:33 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 10:02:33 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 10:02:33 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 10:02:33 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 10:02:33 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 10:02:33 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 10:02:33 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 10:02:33 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 10:02:33 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 10:02:33 - main - INFO - 正在初始化資料庫...
+2025-10-20 10:02:38 - main - INFO - 資料庫結構初始化完成
+2025-10-20 10:02:38 - db.init_data - INFO - 開始初始化資料庫資料...
+2025-10-20 10:02:38 - db.init_data - INFO - 開始匯入文章初始資料...
+2025-10-20 10:02:38 - db.init_data - INFO - 成功匯入 10 筆文章資料
+2025-10-20 10:02:38 - db.init_data - INFO - 資料庫資料初始化完成
+2025-10-20 10:03:14 - routers.posts - INFO - 列出所有文章
+2025-10-20 10:27:04 - main - INFO - 應用程式正在關閉...
+2025-10-20 10:28:14 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 10:28:14 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 10:28:14 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 10:28:14 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 10:28:14 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 10:28:14 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 10:28:14 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 10:28:14 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 10:28:14 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 10:28:14 - main - INFO - 正在初始化資料庫...
+2025-10-20 10:28:19 - main - INFO - 資料庫結構初始化完成
+2025-10-20 10:28:19 - db.init_data - INFO - 開始初始化資料庫資料...
+2025-10-20 10:28:20 - db.init_data - INFO - 資料庫已有 11 筆文章，跳過初始化
+2025-10-20 10:28:20 - db.init_data - INFO - 資料庫資料初始化完成
+2025-10-20 10:28:33 - routers.posts - INFO - 列出所有文章
+2025-10-20 10:52:01 - main - INFO - 應用程式正在關閉...
+2025-10-20 10:54:46 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 10:54:46 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 10:54:46 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 10:54:46 - __main__ - INFO - � 啟動應用程式...
+2025-10-20 10:54:46 - db.init_data - INFO - 建立資料庫表格...
+2025-10-20 10:54:52 - db.init_data - INFO - 資料庫表格建立完成
+2025-10-20 10:54:53 - __main__ - ERROR - ❌ 應用程式初始化失敗: (psycopg2.errors.UndefinedColumn) column posts.likes does not exist
+LINE 2: ...e AS posts_title, posts.content AS posts_content, posts.like...
+                                                             ^
+
+[SQL: SELECT count(*) AS count_1 
+FROM (SELECT posts.id AS posts_id, posts.slug AS posts_slug, posts.title AS posts_title, posts.content AS posts_content, posts.likes AS posts_likes, posts.author_id AS posts_author_id 
+FROM posts) AS anon_1]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-10-20 10:56:01 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 10:56:01 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 10:56:01 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 10:56:01 - __main__ - INFO - � 啟動應用程式...
+2025-10-20 10:56:01 - db.init_data - INFO - 建立資料庫表格...
+2025-10-20 10:56:01 - db.init_data - INFO - 資料庫表格建立完成
+2025-10-20 10:56:01 - db.init_data - INFO - 資料庫為空，開始批次匯入測試資料...
+2025-10-20 10:56:01 - db.init_data - INFO - 匯入作者資料（批次）...
+2025-10-20 10:56:01 - db.init_data - INFO - 成功建立作者映射，共 10 筆
+2025-10-20 10:56:01 - db.init_data - INFO - 匯入文章資料（批次）...
+2025-10-20 10:56:01 - db.init_data - INFO - 成功建立文章映射，共 10 筆
+2025-10-20 10:56:01 - db.init_data - INFO - 匯入評論資料（批次）...
+2025-10-20 10:56:01 - db.init_data - INFO - 成功匯入 10 位作者
+2025-10-20 10:56:01 - db.init_data - INFO - 成功匯入 10 篇文章
+2025-10-20 10:56:01 - db.init_data - INFO - 成功匯入 24 則評論
+2025-10-20 10:56:01 - db.init_data - INFO - ✅ 所有測試資料（批次）匯入完成！
+2025-10-20 10:56:01 - __main__ - INFO - ✅ 應用程式啟動完成
+2025-10-20 10:57:36 - routers.posts - INFO - 成功獲取文章列表: 10 篇文章
+2025-10-20 11:18:14 - __main__ - INFO - 👋 應用程式關閉
+2025-10-20 11:18:17 - config.logging_config - INFO - 日誌系統初始化完成
+2025-10-20 11:18:17 - config.logging_config - INFO - 日誌檔案: /Users/chi-shanyu/Desktop/2.useLogger/logs/app.log
+2025-10-20 11:18:17 - config.logging_config - INFO - 檔案輪替: 最多 5 個檔案，每個最大 5.0MB
+2025-10-20 11:18:17 - __main__ - INFO - � 啟動應用程式...
+2025-10-20 11:18:17 - db.init_data - INFO - 建立資料庫表格...
+2025-10-20 11:18:24 - db.init_data - INFO - 資料庫表格建立完成
+2025-10-20 11:18:25 - db.init_data - INFO - 資料庫為空，開始批次匯入測試資料...
+2025-10-20 11:18:25 - db.init_data - INFO - 匯入作者資料（批次）...
+2025-10-20 11:18:25 - db.init_data - INFO - 成功建立作者映射，共 10 筆
+2025-10-20 11:18:25 - db.init_data - INFO - 匯入文章資料（批次）...
+2025-10-20 11:18:25 - db.init_data - INFO - 成功建立文章映射，共 10 筆
+2025-10-20 11:18:25 - db.init_data - INFO - 匯入評論資料（批次）...
+2025-10-20 11:18:26 - db.init_data - INFO - 成功匯入 10 位作者
+2025-10-20 11:18:26 - db.init_data - INFO - 成功匯入 10 篇文章
+2025-10-20 11:18:26 - db.init_data - INFO - 成功匯入 24 則評論
+2025-10-20 11:18:26 - db.init_data - INFO - ✅ 所有測試資料（批次）匯入完成！
+2025-10-20 11:18:26 - __main__ - INFO - ✅ 應用程式啟動完成
+2025-10-20 11:21:24 - __main__ - INFO - 👋 應用程式關閉
